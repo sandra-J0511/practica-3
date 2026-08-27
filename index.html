@@ -1,0 +1,199 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica 3 - Tablas HTML</title>
+</head>
+
+<body>
+
+    <!-- Div principal: Encabezado -->
+    <div id="encabezado">
+        <h1>Práctica 3: Tablas y divisiones en HTML</h1>
+        <p>
+            Nombre: <div sandra="" guadalupe="" jimenez="" perez=""></div><br>
+            Carrera: Licenciatura en Sistemas Computacionales
+        </p>
+    </div>
+
+    <!-- Div principal: Tablas -->
+    <div id="tablas">
+
+        <!-- Tabla de horario -->
+        <section id="horario">
+            <h2>Horario de clases</h2>
+
+            <table border="1">
+                <tr>
+                    <th colspan="4">Horario semanal</th>
+                </tr>
+                <tr>
+                    <th>Día</th>
+                    <th>Materia</th>
+                    <th>Horario</th>
+                    <th>Aula</th>
+                </tr>
+                <tr>
+                    <td>Lunes</td>
+                    <td>Programación Web</td>
+                    <td>08:00 - 10:00</td>
+                    <td>Aula 1</td>
+                </tr>
+                <tr>
+                    <td>Martes</td>
+                    <td>Bases de Datos</td>
+                    <td>10:00 - 12:00</td>
+                    <td>Aula 2</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td>Redes</td>
+                    <td>08:00 - 10:00</td>
+                    <td>Aula 3</td>
+                </tr>
+                <tr>
+                    <td>Jueves</td>
+                    <td>Programación</td>
+                    <td>10:00 - 12:00</td>
+                    <td>Aula 1</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td>
+                    <td>Ingeniería de Software</td>
+                    <td>08:00 - 10:00</td>
+                    <td>Aula 4</td>
+                </tr>
+            </table>
+        </section>
+
+        <br>
+
+        <!-- Tabla de calificaciones -->
+        <section id="calificaciones">
+            <h2>Tabla de calificaciones</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Materia</th>
+                        <th>Parcial 1</th>
+                        <th>Parcial 2</th>
+                        <th>Parcial 3</th>
+                        <th>Promedio</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Programación Web</td>
+                        <td>90</td>
+                        <td>95</td>
+                        <td>92</td>
+                        <td>92.3</td>
+                    </tr>
+                    <tr>
+                        <td>Bases de Datos</td>
+                        <td>88</td>
+                        <td>90</td>
+                        <td>94</td>
+                        <td>90.6</td>
+                    </tr>
+                    <tr>
+                        <td>Redes</td>
+                        <td>85</td>
+                        <td>89</td>
+                        <td>91</td>
+                        <td>88.3</td>
+                    </tr>
+                    <tr>
+                        <td>Programación</td>
+                        <td>92</td>
+                        <td>90</td>
+                        <td>95</td>
+                        <td>92.3</td>
+                    </tr>
+                    <tr>
+                        <td>Ingeniería de Software</td>
+                        <td>87</td>
+                        <td>93</td>
+                        <td>90</td>
+                        <td>90.0</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="4"><strong>Promedio general</strong></td>
+                        <td><strong>90.7</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <br>
+
+        <!-- Tabla libre: Inventario -->
+        <section id="inventario">
+            <h2>Inventario de equipo de cómputo</h2>
+
+            <table border="1">
+                <tr>
+                    <th>Tipo de equipo</th>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Estado</th>
+                </tr>
+                <tr>
+                    <td rowspan="2">Computadoras</td>
+                    <td>Computadora de escritorio</td>
+                    <td>5</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Laptop</td>
+                    <td>3</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">Accesorios</td>
+                    <td>Teclado</td>
+                    <td>8</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Mouse</td>
+                    <td>8</td>
+                    <td>Disponible</td>
+                </tr>
+            </table>
+        </section>
+
+    </div>
+
+    <br>
+
+    <!-- Div principal: Navegación -->
+    <div id="navegacion">
+        <h2>Menú de navegación</h2>
+
+        <a href="#horario">Horario</a> |
+        <a href="#calificaciones">Calificaciones</a> |
+        <a href="#inventario">Inventario</a>
+    </div>
+
+    <br>
+
+    <!-- Div principal: Pie de página -->
+    <div id="pie">
+        <p>
+            <strong>Nombre:</strong> <div sandra="" guadalupe="" jimenez="" perez=""></div><br>
+            <strong>Carrera:</strong> Licenciatura en Sistemas Computacionales<br>
+            <strong>Semestre:</strong> <div quinto=""></div><br>
+            <strong>Fecha de entrega:</strong> 26 de agosto de 2026
+        </p>
+    </div>
+
+</body>
+</html>
+```
